@@ -1,0 +1,8 @@
+{
+  "name": "blockyard",
+  "version": "1.0.0",
+  "description": "Multiplayer block-building game with chat, voice and admin commands",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" }
+}
